@@ -1,0 +1,81 @@
+Структура папок тома IST23VLAD
+Серийный номер тома: 348C-FB96
+E:.
+|   Lab3.sln
+|   структура.txt
+|   
+\---Lab3
+    |   Form5.resx
+    |   Form4.resx
+    |   Form3.cs
+    |   Program.cs
+    |   Lab3.csproj
+    |   Form5_ViewForm.resx
+    |   App.config
+    |   Form6.resx
+    |   Form5_ViewForm.Designer.cs
+    |   Form5_ViewForm.cs
+    |   Form2.cs
+    |   igokfg_members.mdf
+    |   igokfg_members_log.ldf
+    |   igokfg_membersDataSet.xsd
+    |   igokfg_membersDataSet.Designer.cs
+    |   Lab3.csproj.user
+    |   Form6.cs
+    |   Form4.Designer.cs
+    |   Form2.resx
+    |   igokfg_membersDataSet.xss
+    |   igokfg_membersDataSet.xsc
+    |   Form6.Designer.cs
+    |   Form4.cs
+    |   Form7.cs
+    |   Form3.Designer.cs
+    |   Form2.Designer.cs
+    |   Form7.Designer.cs
+    |   Form7.resx
+    |   Form3.resx
+    |   Form1.resx
+    |   Form1.Designer.cs
+    |   Form1.cs
+    |   
+    +---Properties
+    |       AssemblyInfo.cs
+    |       Resources.resx
+    |       Resources.Designer.cs
+    |       Settings.Designer.cs
+    |       Settings.settings
+    |       
+    +---bin
+    |   +---Debug
+    |   |       Lab3.pdb
+    |   |       igokfg_members.mdf
+    |   |       igokfg_members_log.ldf
+    |   |       Lab3.exe.config
+    |   |       Lab3.exe
+    |   |       
+    |   \---Release
+    \---obj
+        \---Debug
+            |   .NETFramework,Version=v4.8.AssemblyAttributes.cs
+            |   DesignTimeResolveAssemblyReferencesInput.cache
+            |   Lab3.csproj.GenerateResource.cache
+            |   Lab3.csproj.AssemblyReference.cache
+            |   Lab3.Form5_ViewForm.resources
+            |   DesignTimeResolveAssemblyReferences.cache
+            |   Lab3.Form6.resources
+            |   Lab3.Form7.resources
+            |   Lab3.Form1.resources
+            |   Lab3.Properties.Resources.resources
+            |   Lab3.csproj.CoreCompileInputs.cache
+            |   Lab3.exe
+            |   Lab3.pdb
+            |   Lab3.csproj.FileListAbsolute.txt
+            |   Lab3.Form2.resources
+            |   Lab3.Edit_Database.resources
+            |   Lab3.Form4.resources
+            |   
+            \---TempPE
+                    IOGKF_membersDataSet.Designer.cs.dll
+                    IOGKF_membersDataSet1.Designer.cs.dll
+                    igokfg_membersDataSet.Designer.cs.dll
+                    
